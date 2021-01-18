@@ -1,1 +1,1 @@
-🐼 Created with ❤️ by team panda!
+**📘 Written by 🐼 [Team Panda](https://github.com/pandainfo) with ❤️**
