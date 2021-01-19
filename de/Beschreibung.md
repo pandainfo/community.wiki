@@ -10,7 +10,7 @@
 [➡ Startseite](Startseite)
 
 1. [Überblick](#überblick)
-2. [Zieldefinition](#zieldefinition)
+2. [Projektkurzbeschreibung](#projektkurzbeschreibung)
 3. [Abnahmekriterien](#abnahmekriterien)
 4. [Rechtlicher Rahmen](#rechtlicher-rahmen)
 5. [Ist-Zustand](#ist-zustand)
@@ -35,11 +35,17 @@ erweitert und umfasst Ziele, Anforderungen, Funktionen und Rahmenbedingungen des
 
 Das Dokument soll gleichermaßen Grundlage für die Entwicklung sowie für ein Handbuch sein.
 
-## Zieldefinition
+## Projektkurzbeschreibung
 
-> E-Commerce-System mit ISBN- & EDI-Schnittstelle sowie CRM & ERP
+> E-Commerce-Plattform mit ISBN- & EDI-Schnittstelle sowie CRM & ERP
 
-[➡ Langfassung](Ziele)
+[➡ Details](Ziele)
+
+Für eine unabhängige Grätzlbuchhandlung benötigen wir eine Online-Plattform bestehend aus:
+
+* **Webshop** für bequeme Bestellung & Bestellabwicklung über Smartphone, Tablet oder PC
+* **CRM-System** inkl. Newsletterfunktionalität zur Kundenbetreuung sowie für Marketing-Kampagnen
+* **Warenwirtschaft** für Inventur/Buchbestand sowie für automatisierte Bestellungen bei der Verlagsauslieferung.
 
 ## Abnahmekriterien
 

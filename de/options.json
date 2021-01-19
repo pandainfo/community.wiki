@@ -9,6 +9,13 @@
       "Startseite.md"
     ],
     "order": [
+      "Beschreibung.md",
+      "Ziele.md",
+      "Struktur.md",
+      "Stakeholder.md",
+      "Seiten.md",
+      "Produktimport.md",
+      "Buchbestellungen.md",
       "Verhaltenskodex.md"
     ]
   },
