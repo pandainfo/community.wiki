@@ -1,9 +1,9 @@
 [![Team Panda](https://avatars2.githubusercontent.com/u/48161788?s=100&v=4)](https://github.com/pandainfo)
 
+**Panda Wiki**
+
   * [Home](./Home)
   * [Code of Conduct](./Code-of-Conduct)
-  * [Code of Conduct DE](./Code-of-Conduct-DE)
-  * [Home DE](./Home-DE)
   * [Seiten](./Seiten)
   * [Stakeholder](./Stakeholder)
   * [Struktur](./Struktur)
