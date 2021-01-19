@@ -16,7 +16,7 @@ Im Moment ist der Hauptzweck dieses Wikis die Erstellung unseres SRS-Dokuments. 
 
 Willkommen bei Team panda! Wir lieben Zusammenarbeit und neue Team-Members. Solltest du zum ersten Mal etwas zu diesem Projekt beitragen, wäre es schön, wenn du dich kurz vorstellen und uns dein Interesse an dem Projekt und die damit verbundenen Erfahrungen mitteilen könntest.
 
-Bitte beachte, dass wir wie andere Projekte einen [Verhaltenskodex](../Code-of-Conduct-DE) haben, der mit der [Netiquette] der alten Zeit vergleichbar ist. Wir bitten dich, diese Community-Standards sorgfältig zu lesen und bei jeder Interaktion mit diesem Projekt, seinen Team-Members und unseren Mitwirkenden zu verfolgen.
+Bitte beachte, dass wir wie andere Projekte einen [Verhaltenskodex](Verhaltenskodex) haben, der mit der [Netiquette] der alten Zeit vergleichbar ist. Wir bitten dich, diese Community-Standards sorgfältig zu lesen und bei jeder Interaktion mit diesem Projekt, seinen Team-Members und unseren Mitwirkenden zu verfolgen.
 
 ## Lizenz
 

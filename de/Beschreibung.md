@@ -7,7 +7,7 @@
 
 # Projektbeschreibung
 
-[➡ Startseite](Willkommen.md)
+[➡ Startseite](Startseite)
 
 1. [Überblick](#überblick)
 2. [Zieldefinition](#zieldefinition)
@@ -39,7 +39,7 @@ Das Dokument soll gleichermaßen Grundlage für die Entwicklung sowie für ein H
 
 > E-Commerce-System mit ISBN- & EDI-Schnittstelle sowie CRM & ERP
 
-[➡ Langfassung](Ziele.md)
+[➡ Langfassung](Ziele)
 
 ## Abnahmekriterien
 
@@ -50,7 +50,7 @@ werden. Unsere pragmatische Beschreibung von erledigt (Definition of Done) laute
 
 > Fertig ist, was funktioniert und vom Team akzeptiert vzw. im Team abgestimmt wurde.
 
-Ziel ist die Einbindung möglichst vieler aktiver [Stakeholder](Stakeholder.md) in die
+Ziel ist die Einbindung möglichst vieler aktiver [Stakeholder](Stakeholder) in die
 Systemkonzeption sowie in die laufende Produktentwicklung anhand von Feebackschleifen.
 
 ## Rechtlicher Rahmen
@@ -139,7 +139,7 @@ Sicht der Auftraggeberin **Librería Utopía**.
 
 ## Rollen und Verantwortlichkeiten
 
-[➡ Stakeholder](Stakeholder.md)
+[➡ Stakeholder](Stakeholder)
 
 Benutzer\*inneneigenschaften sowie Gruppen für die rollenbasierte Zugriffskontrolle (RBAC)
 werden hier definiert. Ebenso müssen alle Projektverantwortlichkeiten klar festgelegt werden.
