@@ -4,6 +4,7 @@
 
   * [Verhaltenskodex](./Verhaltenskodex)
   * [Beschreibung](./Beschreibung)
+  * [Produktimport](./Produktimport)
   * [Seiten](./Seiten)
   * [Stakeholder](./Stakeholder)
   * [Struktur](./Struktur)
