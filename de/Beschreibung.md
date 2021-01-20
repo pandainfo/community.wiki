@@ -202,6 +202,7 @@ des Projekts (Scope statement) festgehalten.
 [node.js]: https://github.com/nodesource/distributions "Node.js Binary Distributions"
 [npm]: https://docs.npmjs.com/cli/v6/configuring-npm/install "Node Package Manager – Install"
 [Sass]: https://sass-lang.com/dart-sass "Sass CSS stylesheet language – Install"
+[Bootstrap]: https://getbootstrap.com/ "Bootstrap Web Framework"
 [Lumberjack]: https://lumberjack.rareloop.com/ "WordPress MVC Framework"
 [Webpack]: https://webpack.js.org/ "JavaScript-Bundler"
 [Laravel Mix]: https://laravel-mix.com/ "Laravel Mix Webpack Helper"
