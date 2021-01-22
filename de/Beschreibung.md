@@ -1,13 +1,6 @@
-<br />
-<p align="center">
-  <a href="https://github.com/pandainfo">
-    <img alt="Team Panda" src="https://avatars2.githubusercontent.com/u/48161788?s=200&v=4" height="100">
-  </a>
-</p>
-
 # Projektbeschreibung
 
-[➡ Startseite](Startseite)
+> [➡ **Startseite**](Startseite)
 
 1. [Überblick](#überblick)
 2. [Projektkurzbeschreibung](#projektkurzbeschreibung)
@@ -37,9 +30,9 @@ Das Dokument soll gleichermaßen Grundlage für die Entwicklung sowie für ein H
 
 ## Projektkurzbeschreibung
 
-> E-Commerce-Plattform mit ISBN- & EDI-Schnittstelle sowie CRM & ERP
+> [➡ **Details**](Ziele)
 
-[➡ Details](Ziele)
+> E-Commerce-Plattform mit ISBN- & EDI-Schnittstelle sowie CRM & ERP
 
 Für eine unabhängige Grätzlbuchhandlung benötigen wir eine Online-Plattform bestehend aus:
 
@@ -145,7 +138,7 @@ Sicht der Auftraggeberin **Librería Utopía**.
 
 ## Rollen und Verantwortlichkeiten
 
-[➡ Stakeholder](Stakeholder)
+> [➡ **Stakeholder**](Stakeholder)
 
 Benutzer\*inneneigenschaften sowie Gruppen für die rollenbasierte Zugriffskontrolle (RBAC)
 werden hier definiert. Ebenso müssen alle Projektverantwortlichkeiten klar festgelegt werden.

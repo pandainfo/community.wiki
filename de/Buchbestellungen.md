@@ -5,27 +5,39 @@
 
 ## Zieldefinition
 
-Unsere Projektziele für die  **EDIFACT-Schnittstelle**  (die eigentliche Herausforderung) sind wie folgt (Verkäufer\*innenansicht):
+Unsere Projektziele für die **EDIFACT-Schnittstelle** sind wie folgt
+(Verkäufer\*innenperspektive):
 
-1. Über den Webshop wird angezeigt, ob ein Titel auf Lager ist:
-   1. in der Buchhandlung (Lagerbestand beim Anlegen manuell eingetragen) oder
-   2. bei der Auslieferung (automatische Abfrage via EDIFACT-Schnittstelle, DB oder Product-Feed)
-2. Wird ein Titel aus dem Lagerbestand der Buchhandlung bestellt, erhalte ich eine Mail.
-3. Ist ein Titel in der Buchhandlung nicht lagernd, wird die Bestellung automatisiert an die Auslieferung weitergeleitet.
-4. Versandavis und Lieferschein/Rechnung erhalte ich automatisiert (z.B. via FTP).
+1. [ ] Über den Webshop wird angezeigt, ob ein Titel auf Lager ist:
+   1. [ ] in der Buchhandlung (Lagerbestand beim Anlegen manuell eingetragen) oder
+   2. [ ] bei der Auslieferung (automatische Abfrage via EDIFACT-Schnittstelle, DB oder Product-Feed)
+2. [ ] Wird ein Titel aus dem Lagerbestand der Buchhandlung bestellt, erhalten wir eine E-Mail-Benachrichtung.
+3. [ ] Ist ein Titel in der Buchhandlung nicht lagernd, wird die Bestellung automatisiert an die Auslieferung weitergeleitet.
+4. [ ] Versandavis und Lieferschein/Rechnung erhalten wir automatisiert via E-Mail und FTP.
 
-Bei ONIX geht es also um den Produktimport, bei EDIFACT um B2B-Buchbestellungen direkt bei der Auslieferung.
+NB: Bei ONIX geht es also um den Produktimport, bei EDIFACT um B2B-Buchbestellungen
+direkt bei der Auslieferung.
 
-Wie bei ONIX (XML-File) findet die Kommunikation bei EDIFACT asynchron via FTP/SFTP statt. Eine Konvertierung der Daten in XML und zurück würde wahrscheinlich vollkommen ausreichen.
+Wie bei ONIX (XML-File) findet die Kommunikation bei EDIFACT asynchron via FTP/SFTP statt.
+Eine Konvertierung der Daten in XML und zurück würde wahrscheinlich vollkommen ausreichen.
 
 ## Nachrichtentypen
 
-Folgende EDIFACT-Nachrichtentypen (Standards EANCOM D.96A bzw. EANCOM D.01B Media) werden benötigt:
+Die EDI-Schnittstelle ermöglicht Erstellung und Parsen der nachfolgenden
+EDIFACT-Nachrichtentypen (Standards EANCOM D.96A bzw. EANCOM D.01B Media).
 
-1. EDIFACT Bestelldaten (Nachrichtentyp: ORDERS)
-2. EDIFACT Auftragsbestätigung (Nachrichtentyp: ORDRSP)
-3. EDIFACT Rechnungsdaten (Nachrichtentyp: INVOIC)
-4. EDIFACT Lieferavis (Datenformat: DESADV)
+1. [ ] `ORDERS` für Bestelldaten
+2. [ ] `ORDRSP` für Auftragsbestätigungen
+3. [ ] `INVOIC` für Rechnungsdaten
+4. [ ] `EDIFACT` für Lieferavise
+
+## Funktionen
+
+* [ ] Senden und Empfangen von EDIfact-Nachrichten über eine bereitzustellende EDI-Schnittstelle
+* [ ] HTTPS REST API zur Abfrage von Echtzeitinformationen wie Preisen und Lagerständen
+* [ ] E-Mail-Empfang asynchroner Nachrichten wie Lieferavisen, Lieferscheinen und elektronischen Rechnungen
+* [ ] Erstellung und Parsen von EDIfact-Nachrichten und Speicherung in der Datenbank
+* [ ] Anbindung an ERP, CRM, FiBu und Registrierkasse
 
 ## Programmbibliotheken
 
@@ -34,7 +46,7 @@ PHP- & JS-Bibliotheken etc. (Parser, Generatoren) für EDIFACT sind ebenfalls vo
 * [https://packagist.org/package/search?query=EDIFACT](https://packagist.org/package/search?query=EDIFACT)
 * [https://www.npmjs.com/search?q=EDIFACT](https://www.npmjs.com/search?q=EDIFACT)
 
-Am Vielversprechendsten sieht für mich das hier aus: [Tools to process EDI messages in UN/EDIFACT format](https://github.com/php-edifact/edifact "https://github.com/php-edifact/edifact")
+Am Vielversprechendsten sieht das hier aus: [Tools to process EDI messages in UN/EDIFACT format](https://github.com/php-edifact/edifact "https://github.com/php-edifact/edifact")
 
 ## EDI-Standard
 
