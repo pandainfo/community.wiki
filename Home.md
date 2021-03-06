@@ -2,9 +2,18 @@
 
 > [➡ Deutschsprachige Beschreibung](Startseite)
 
-This is the project space of 🐾 **association panda!** in Vienna.
+## Panda E-commerce Platform
+
+* **Requirements for Version 1.0**
+* **Compiled by Pablo Hörtner <<redtux@pm.me>>**
+* **Copyright &copy; Vienna 2021**
+
+**🄯 Copyleft:** Explicit permission is granted to use, modify,
+and distribute this document under the terms of the [GNU AGPL].
 
 ## Overview
+
+This is the project space of 🐾 **association panda!** in Vienna.
 
 Together with the bookshop [Librería Utopía](https://radicalbookstore.com/) we are currently working on our panda platform.
 

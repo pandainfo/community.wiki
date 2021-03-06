@@ -1,8 +1,17 @@
 # Willkommen im PandaWiki
 
-Dies ist der Projektraum von 🐾 **assoziation panda!** in Wien.
+## Panda E-Commerce-Plattform
+
+* **Anforderungen für Version 1.0**
+* **Zusammengestellt von Pablo Hörtner <<redtux@pm.me>>**
+* **Copyright &copy; Wien 2021**
+
+**🄯 Copyleft:** Hiermit wird die explizite Erlaubnis erteilt, dieses Dokument
+unter den Bedingungen der [GNU AGPL] zu verwenden, zu verändern und zu verbreiten.
 
 ## Überblick
+
+Dies ist der Projektraum von 🐾 **assoziation panda!** in Wien.
 
 Zusammen mit der Buchhandlung [Librería Utopía](https://radicalbookstore.com/) arbeiten wir derzeit an unserer Panda-Plattform.
 
