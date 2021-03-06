@@ -9,7 +9,8 @@
       "Home.md"
     ],
     "order": [
-      "Code-of-Conduct.md"
+      "Code-of-Conduct.md",
+      "License.md"
     ]
   },
   "separator": ":-",
