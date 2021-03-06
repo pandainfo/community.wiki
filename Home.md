@@ -20,6 +20,27 @@ Welcome to team panda! We love contributions and new team members. In case you a
 
 Please note that like other projects we have a [Code of Conduct](Code-of-Conduct), comparable to the old days' [Netiquette]. We kindly ask you to read these community standards carefully and to follow it in in every interaction with this project, its team members, and our contributors.
 
+## Revision History
+
+| Version | Name          | Date       | Reason For Changes / Comments      |
+|---------|---------------|------------|------------------------------------|
+| 0.1.0   | Pablo Hörtner | 2020/09/20 | [Docs] Initial creation            |
+| 0.2.0   | Pablo Hörtner | 2020/10/14 | Restructuring                      |
+| 0.3.0   | Pablo Hörtner | 2020/10/26 | WP Core & WP Client                |
+| 0.4.0   | Pablo Hörtner | 2020/11/15 | Docs Pandastic Theme               |
+| 0.5.0   | Pablo Hörtner | 2021/01/15 | [Wiki] Initial creation            |
+| 0.6.0   | Pablo Hörtner | 2021/01/16 | CMS Pages & Project Goals          |
+| 0.7.0   | Pablo Hörtner | 2021/01/18 | Project Specification              |
+| 0.8.0   | Pablo Hörtner | 2021/01/19 | Interfaces (ISBN, EDI)             |
+| 0.9.0   | Pablo Hörtner | 2021/01/22 | Modules (CMS, CRM, ISBN, EDI)      |
+| 0.10.0  | Pablo Hörtner | 2021/01/23 | Collaboration guidelines           |
+| 0.11.0  | Pablo Hörtner | 2021/01/28 | GitHub Issue Labels                |
+| 1.0.0   | Pablo Hörtner | 2021/03/07 | Requirements Specification Ver 1.0 |
+| -       | -             | -          | -                                  |
+
+[Docs]: https://pandainfo.github.io/community/ "Panda Docs"
+[Wiki]: https://github.com/pandainfo/community/wiki "PandaWiki"
+
 ## License
 
 Unless noted otherwise, all the content on this wiki like the rest of this project is released
