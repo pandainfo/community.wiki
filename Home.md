@@ -21,17 +21,31 @@ Welcome to team panda! We love contributions and new team members. In case you a
 Please note that like other projects we have a [Code of Conduct](Code-of-Conduct), comparable to the old days' [Netiquette]. We kindly ask you to read these community standards carefully and to follow it in in every interaction with this project, its team members, and our contributors.
 
 ## License
-Unless noted otherwise, all the content on this wiki is released under the therms of the **Creative Commons License [Attribution-ShareAlike 4.0 International (CC-BY-SA-4.0)](https://choosealicense.com/licenses/cc-by-sa-4.0/)**.
 
-### Permissions
+Unless noted otherwise, all the content on this wiki like the rest of this project is released
+under the therms of the [GNU AGPL].
+
+[GNU AGPL]: ./License "GNU Affero General Public License"
+
+### 🟢 Permissions
 
 * Commercial use
 * Distribution
 * Modification
+* Patent use
 * Private use
 
-### Conditions
+### 🔵 Conditions
 
+* Disclose source
 * License and copyright notice
+* Network use is distribution
 * Same license
 * Changelog
+
+### 🔴 Limitations
+
+* No Liability
+* No Warranty
+
+[Netiquette]: https://tools.ietf.org/html/rfc1855 "Netiquette Guidelines"

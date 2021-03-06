@@ -20,19 +20,30 @@ Bitte beachte, dass wir wie andere Projekte einen [Verhaltenskodex](Verhaltensko
 
 ## Lizenz
 
-Sofern nicht anders angegeben, werden alle Inhalte dieses Wikis unter den Bedingungen der **Creative-Commons-Lizenz [Namensnennung-Share Alike 4.0 International (CC-BY-SA-4.0)](https://creativecommons.org/licenses/by-sa/4.0/legalcode.de)** veröffentlicht.
+Sofern nicht anders angegeben, werden alle Inhalte dieses Wikis wie der Rest dieses Projekts
+unter den Bedingungen der [GNU AGPL] veröffentlicht.
 
-### Berechtigungen
+[GNU AGPL]: ./License "GNU Affero General Public License"
+
+### 🟢 Rechte
 
 * Kommerzielle Nutzung
 * Weitergabe
 * Änderung
+* Patentverwendung
 * Private Nutzung
 
-### Bedingungen
+### 🔵 Bedingungen
 
+* Veröffentlichung des Quellcodes
 * Lizenz- und Copyright-Hinweis
+* Netzwerknutzung bedeutet Weitergabe
 * Gleiche Lizenz
 * Änderungsprotokoll
+
+### 🔴 Einschränkungen
+
+* Keine Haftung
+* Keine Gewährleistung
 
 [Netiquette]: https://tools.ietf.org/html/rfc1855 "Netiquette Guidelines"
