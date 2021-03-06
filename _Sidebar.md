@@ -2,6 +2,7 @@
 
 [**Join us!**](https://github.com/pandainfo)
 
+  * [Home](./Home)
   * [Code of Conduct](./Code-of-Conduct)
   * [License](./License)
 

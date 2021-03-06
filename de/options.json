@@ -5,10 +5,9 @@
     "category-1": "[![Team Panda](https://avatars2.githubusercontent.com/u/48161788?s=50&v=4)](https://github.com/pandainfo)\n\n[**Join us!**](https://github.com/pandainfo)\n\n{{{subitems}}}\n"
   },
   "rules": {
-    "exclude": [
-      "Startseite.md"
-    ],
+    "exclude": [],
     "order": [
+      "Startseite.md",
       "Beschreibung.md",
       "Ziele.md",
       "Struktur.md",

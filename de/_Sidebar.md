@@ -2,6 +2,7 @@
 
 [**Join us!**](https://github.com/pandainfo)
 
+  * [Startseite](./Startseite)
   * [Beschreibung](./Beschreibung)
   * [Ziele](./Ziele)
   * [Struktur](./Struktur)
