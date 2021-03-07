@@ -13,8 +13,6 @@
   * [Buchbestellungen](./Buchbestellungen)
   * [Verhaltenskodex](./Verhaltenskodex)
   * [CRM](./CRM)
-  * [Features](./Features)
-  * [Glossar](./Glossar)
   * [Kontakt](./Kontakt)
   * [Module](./Module)
 
