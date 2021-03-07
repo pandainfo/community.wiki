@@ -8,6 +8,7 @@
     "exclude": [],
     "order": [
       "Startseite.md",
+      "Copyright.md",
       "Beschreibung.md",
       "Ziele.md",
       "Struktur.md",
