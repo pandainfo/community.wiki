@@ -4,6 +4,7 @@
 
   * [Home](./Home)
   * [About](./About)
+  * [Translation](./Translation)
   * [Code of Conduct](./Code-of-Conduct)
   * [License](./License)
 
